@@ -88,7 +88,7 @@ function render() {
 // ---------- Ana ekran ----------
 function renderHome() {
   const order = core.deckOrder(recipes(), state.day);
-  const cards = core.remaining(order, filter, core.swipedIDs(state));
+  const cards = core.remaining(order, filter, state);
   const count = core.selectedRecipes(state, recipes()).length;
   const date = new Intl.DateTimeFormat("tr-TR", { day: "numeric", month: "long", weekday: "long" })
     .format(new Date()).toLocaleUpperCase("tr-TR");
@@ -158,7 +158,7 @@ function emptyHTML() {
   return `
   <div class="empty">
     <span style="color:var(--terracotta)">${icon.pot(56)}</span>
-    <h2>${filter === "all" ? "Bugünlük kart kalmadı" : `${methodName(filter)} kartları bitti`}</h2>
+    <h2>${filter === "all" ? "Hepsini seçtin" : `Bütün ${methodName(filter).toLocaleLowerCase("tr-TR")} tariflerini seçtin`}</h2>
     <p>${any ? "Seçtiğin tarifler sepette hazır." : "Yarın yeni bir deste seni bekliyor."}</p>
     <div class="btn-row">
       ${filter === "all" ? "" : '<button class="btn ghost" data-show-all>Hepsini göster</button>'}

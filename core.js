@@ -36,8 +36,14 @@ export function deckOrder(recipes, day) {
   return list;
 }
 
-export function remaining(order, filter, swiped) {
-  return order.filter((r) => (filter === "all" || r.method === filter) && !swiped.has(r.id));
+/** Önce hiç görülmemiş kartlar, ardından geçilenler (geçilme sırasıyla). Seçilenler çıkmaz. */
+export function remaining(order, filter, state) {
+  const liked = new Set(state.liked);
+  const passed = new Set(state.disliked);
+  const byId = new Map(order.map((r) => [r.id, r]));
+  const fresh = order.filter((r) => !liked.has(r.id) && !passed.has(r.id));
+  const again = state.disliked.map((id) => byId.get(id)).filter(Boolean);
+  return [...fresh, ...again].filter((r) => filter === "all" || r.method === filter);
 }
 
 export function emptyState(day) {
@@ -56,36 +62,44 @@ export function loadState(raw, today) {
   return emptyState(today);
 }
 
-export function swipedIDs(state) {
-  return new Set(state.history.map((h) => h.id));
-}
-
 export function record(state, id, direction) {
-  if (swipedIDs(state).has(id)) return state;
+  if (state.liked.includes(id)) return state;
+  const from = state.disliked.indexOf(id);
+  const disliked = state.disliked.filter((x) => x !== id);
   return {
     ...state,
-    history: [...state.history, { id, direction }],
+    history: [...state.history, { id, direction, from }],
     liked: direction === "like" ? [...state.liked, id] : state.liked,
-    disliked: direction === "dislike" ? [...state.disliked, id] : state.disliked,
+    disliked: direction === "dislike" ? [...disliked, id] : disliked,
   };
 }
 
 export function undoLast(state) {
   const last = state.history[state.history.length - 1];
   if (!last) return { state, id: null };
+  const disliked = state.disliked.filter((x) => x !== last.id);
+  const from = typeof last.from === "number" ? last.from : -1;
+  if (from >= 0) disliked.splice(from, 0, last.id);
   return {
     id: last.id,
     state: {
       ...state,
       history: state.history.slice(0, -1),
       liked: state.liked.filter((x) => x !== last.id),
-      disliked: state.disliked.filter((x) => x !== last.id),
+      disliked,
     },
   };
 }
 
+/** Sepetten çıkarılan kart geçilenlere döner, destede yeniden görünür. */
 export function removeLiked(state, id) {
-  return { ...state, liked: state.liked.filter((x) => x !== id) };
+  if (!state.liked.includes(id)) return state;
+  return {
+    ...state,
+    liked: state.liked.filter((x) => x !== id),
+    disliked: [...state.disliked.filter((x) => x !== id), id],
+    history: state.history.filter((h) => h.id !== id),
+  };
 }
 
 export function selectedRecipes(state, recipes) {
