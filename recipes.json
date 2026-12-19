@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "recipes": [
     {
       "id": "firinda-tavuk-patates",
@@ -221,144 +221,6 @@
       "sourceUrl": "https://yemek.com/tarif/firinda-patatesli-tavuk-baget/"
     },
     {
-      "id": "firinda-kofteli-patates-dizme",
-      "title": "Kızartmasız Fırında Köfteli Patates Dizme",
-      "method": "oven",
-      "durationMinutes": 60,
-      "servings": 2,
-      "coverImage": "images/firinda-kofteli-patates-dizme/cover.jpg",
-      "ingredients": [
-        {
-          "name": "Orta yağlı kıyma",
-          "amount": "200 g"
-        },
-        {
-          "name": "Rendelenmiş soğan",
-          "amount": "1/2 adet"
-        },
-        {
-          "name": "Yumurta",
-          "amount": "1/2 adet"
-        },
-        {
-          "name": "Galeta unu",
-          "amount": "1/2 çay bardağı"
-        },
-        {
-          "name": "Maydanoz",
-          "amount": "birkaç dal"
-        },
-        {
-          "name": "Tuz, karabiber, kimyon",
-          "amount": "1/2'şer çay kaşığı"
-        },
-        {
-          "name": "Patates",
-          "amount": "2 orta boy"
-        },
-        {
-          "name": "Domates",
-          "amount": "1 adet"
-        },
-        {
-          "name": "Salça (biber ya da domates)",
-          "amount": "1/2 yemek kaşığı"
-        },
-        {
-          "name": "Sıvı yağ",
-          "amount": "1 yemek kaşığı"
-        },
-        {
-          "name": "Sıcak su",
-          "amount": "1/2 su bardağı"
-        }
-      ],
-      "steps": [
-        {
-          "text": "Kıyma, soğan, yumurta, galeta unu, maydanoz ve baharatları yoğurup 10 dakika dinlendir.",
-          "image": null
-        },
-        {
-          "text": "Patates ve domatesi halka doğra, köfteleri de aynı boyda yassı şekillendir.",
-          "image": null
-        },
-        {
-          "text": "Patates, köfte ve domatesi tepsiye dik olarak sırayla diz.",
-          "image": null
-        },
-        {
-          "text": "Salçayı yağ ve sıcak suyla bir kasede çırpıp tepsinin üzerine gezdir.",
-          "image": null
-        },
-        {
-          "text": "Önceden ısıtılmış 180 derece fırında yaklaşık 40 dakika pişir.",
-          "image": null
-        }
-      ],
-      "sourceUrl": "https://yemek.com/tarif/kizartmadan-firinda-kofteli-patates-dizme/"
-    },
-    {
-      "id": "patlicanli-tepsi-kebabi",
-      "title": "Patlıcanlı Tepsi Kebabı",
-      "method": "oven",
-      "durationMinutes": 75,
-      "servings": 2,
-      "coverImage": "images/patlicanli-tepsi-kebabi/cover.jpg",
-      "ingredients": [
-        {
-          "name": "Patlıcan",
-          "amount": "2-3 adet"
-        },
-        {
-          "name": "Kıyma",
-          "amount": "250 g"
-        },
-        {
-          "name": "Sarımsak",
-          "amount": "2 diş"
-        },
-        {
-          "name": "Domates",
-          "amount": "1-2 adet"
-        },
-        {
-          "name": "Sivri biber",
-          "amount": "3 adet"
-        },
-        {
-          "name": "Zeytinyağı",
-          "amount": "2-3 yemek kaşığı"
-        },
-        {
-          "name": "Tuz, karabiber, toz kırmızı biber",
-          "amount": "birer tutam"
-        }
-      ],
-      "steps": [
-        {
-          "text": "Patlıcanları kalın halka doğra ve acısı çıksın diye tuzlu suda beklet.",
-          "image": null
-        },
-        {
-          "text": "Kıymaya rendelenmiş sarımsak ve baharatları ekleyip iyice yoğur.",
-          "image": null
-        },
-        {
-          "text": "Yuvarlak tepsiye bir patlıcan, bir köfte olacak şekilde diz; ortaya kalan patlıcanları koy.",
-          "image": null
-        },
-        {
-          "text": "Doğranmış domates ve biberleri ekle, tuz serp, zeytinyağı gezdir.",
-          "image": null
-        },
-        {
-          "text": "Yağlı kâğıtla kapatıp 190 derecede 40 dakika, sonra açık olarak 20 dakika daha pişir.",
-          "image": null
-        }
-      ],
-      "sourceUrl": "https://yemek.com/tarif/patlicanli-tepsi-kebabi/"
-    },
-    {
       "id": "firinda-sebzeli-somon",
       "title": "Fırında Sebzeli Somon",
       "method": "oven",
@@ -516,7 +378,7 @@
       "id": "firinda-pratik-turlu",
       "title": "Fırında Pratik Türlü",
       "method": "oven",
-      "durationMinutes": 35,
+      "durationMinutes": 45,
       "servings": 2,
       "coverImage": "images/firinda-pratik-turlu/cover.jpg",
       "ingredients": [
@@ -563,23 +425,19 @@
       ],
       "steps": [
         {
-          "text": "Fırını 175 dereceye ısıt.",
+          "text": "Fırını 180 dereceye ısıt.",
           "image": null
         },
         {
-          "text": "Patates, patlıcan, domates ve fasulyeyi doğra.",
+          "text": "Patates, patlıcan, domates ve fasulyeyi iri doğrayıp tepsiye koy.",
           "image": null
         },
         {
-          "text": "Salçaları, yağı, suyu, tuzu ve karabiberi bir kasede karıştır.",
+          "text": "Salçaları, yağı, suyu, tuzu ve karabiberi bir kasede karıştırıp tepsiye dök ve harmanla.",
           "image": null
         },
         {
-          "text": "Sebzeleri ve sosu tek tepside harmanla.",
-          "image": null
-        },
-        {
-          "text": "30 dakika pişir, her 10 dakikada bir karıştır.",
+          "text": "35-40 dakika pişir, yarısında bir kez karıştır.",
           "image": null
         }
       ],
@@ -589,10 +447,18 @@
       "id": "firinda-domatesli-orzo-beyaz-peynir",
       "title": "Fırında Domatesli Beyaz Peynirli Arpa Şehriye",
       "method": "oven",
-      "durationMinutes": 70,
+      "durationMinutes": 45,
       "servings": 2,
       "coverImage": "images/firinda-domatesli-orzo-beyaz-peynir/cover.jpg",
       "ingredients": [
+        {
+          "name": "Arpa şehriye (çiğ)",
+          "amount": "1/2 su bardağı (80 g)"
+        },
+        {
+          "name": "Konserve doğranmış domates",
+          "amount": "1/2 kutu (200 g)"
+        },
         {
           "name": "Kırmızı soğan",
           "amount": "1/4 adet"
@@ -603,31 +469,23 @@
         },
         {
           "name": "Sarımsak",
-          "amount": "3 diş"
-        },
-        {
-          "name": "Konserve bütün domates",
-          "amount": "1/2 kutu (yaklaşık 400 g)"
-        },
-        {
-          "name": "Arpa şehriye (çiğ)",
-          "amount": "1/2 su bardağı (80 g)"
+          "amount": "2 diş"
         },
         {
           "name": "Sıcak su",
-          "amount": "1 su bardağı"
+          "amount": "1,5 su bardağı"
+        },
+        {
+          "name": "Zeytinyağı",
+          "amount": "2 yemek kaşığı"
+        },
+        {
+          "name": "Tuz, karabiber, pul biber",
+          "amount": "göz kararı"
         },
         {
           "name": "Beyaz peynir",
           "amount": "65 g"
-        },
-        {
-          "name": "Kişniş tohumu (toz)",
-          "amount": "1/2 çay kaşığı"
-        },
-        {
-          "name": "Zeytinyağı, tuz, karabiber, pul biber",
-          "amount": "göz kararı"
         },
         {
           "name": "Maydanoz",
@@ -636,23 +494,23 @@
       ],
       "steps": [
         {
-          "text": "Fırını 220 dereceye ısıt; soğan, biber ve bütün sarımsakları tepsiye yay, zeytinyağı ve tuzla 15-20 dakika kızart.",
+          "text": "Fırını 200 dereceye ısıt.",
           "image": null
         },
         {
-          "text": "Domatesleri elinle ezip baharatlarla tepsiye ekle ve 10 dakika daha pişir.",
+          "text": "Soğanı, biberi ve sarımsağı doğrayıp çiğ şehriye, domates, su, zeytinyağı ve baharatlarla tepside karıştır.",
           "image": null
         },
         {
-          "text": "Domates ve sarımsağı çatalla ez; çiğ şehriyeyi, sıcak suyu ve konserve suyunu ekleyip karıştır.",
+          "text": "Peyniri ortaya koy, tepsiyi folyoyla kapatıp 25 dakika pişir.",
           "image": null
         },
         {
-          "text": "Üstüne peynir dilimlerini koy ve 20-30 dakika pişir, arada 2-3 kez karıştır; kurursa biraz su ekle.",
+          "text": "Folyoyu alıp bir kez karıştır ve 10 dakika daha pişir.",
           "image": null
         },
         {
-          "text": "5 dakika dinlendirip maydanozla servis et.",
+          "text": "Maydanoz serpip servis et.",
           "image": null
         }
       ],
@@ -720,6 +578,164 @@
       "sourceUrl": "https://theconscientiouseater.com/wprm_print/chickpea-and-broccoli-sheet-pan-dinner"
     },
     {
+      "id": "firinda-sebzeli-pilav",
+      "title": "Fırında Sebzeli Pilav",
+      "method": "oven",
+      "durationMinutes": 65,
+      "servings": 2,
+      "coverImage": "images/firinda-sebzeli-pilav/cover.jpg",
+      "ingredients": [
+        {
+          "name": "Brüksel lahanası (yoksa biraz daha karnabahar)",
+          "amount": "100 g"
+        },
+        {
+          "name": "Karnabahar",
+          "amount": "1/4 adet"
+        },
+        {
+          "name": "Brokoli",
+          "amount": "1/4 adet"
+        },
+        {
+          "name": "Kırmızı soğan",
+          "amount": "1 küçük boy"
+        },
+        {
+          "name": "Havuç",
+          "amount": "1 küçük boy"
+        },
+        {
+          "name": "Pirinç",
+          "amount": "1/2 su bardağı"
+        },
+        {
+          "name": "Domates püresi",
+          "amount": "100 g"
+        },
+        {
+          "name": "Sıcak su",
+          "amount": "1 su bardağı"
+        },
+        {
+          "name": "Tuz",
+          "amount": "1/2 tatlı kaşığı"
+        },
+        {
+          "name": "Karabiber",
+          "amount": "1/2 çay kaşığı"
+        },
+        {
+          "name": "Toz kırmızı biber",
+          "amount": "1 çay kaşığı"
+        },
+        {
+          "name": "Tereyağı",
+          "amount": "1/2 yemek kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Fırını 200 dereceye ısıt, pirinci yıkayıp suyunu süz.",
+          "image": null
+        },
+        {
+          "text": "Brüksel lahanasını ikiye böl, karnabahar ve brokoliyi çiçeklerine ayır, soğanla havucu iri doğra.",
+          "image": null
+        },
+        {
+          "text": "Sebzeleri, pirinci, domates püresini, sıcak suyu ve baharatları derin bir fırın kabında karıştır, tereyağını üstüne koy.",
+          "image": null
+        },
+        {
+          "text": "Kabın üstünü yağlı kağıtla kapatıp 40 dakika pişir.",
+          "image": null
+        },
+        {
+          "text": "Kağıdı kaldır, 10 dakika daha pişir ve yoğurtla servis et.",
+          "image": null
+        }
+      ],
+      "sourceUrl": "https://yemek.com/tarif/firin-kabinda-sebzeli-pilav/"
+    },
+    {
+      "id": "firinda-kuru-fasulye",
+      "title": "Fırın Poşetinde Kuru Fasulye",
+      "method": "oven",
+      "durationMinutes": 100,
+      "servings": 2,
+      "coverImage": "images/firinda-kuru-fasulye/cover.jpg",
+      "ingredients": [
+        {
+          "name": "Haşlanmış kuru fasulye (kavanoz)",
+          "amount": "1 kavanoz (yaklaşık 400 g)"
+        },
+        {
+          "name": "Dana kuşbaşı",
+          "amount": "100 g"
+        },
+        {
+          "name": "Soğan",
+          "amount": "1 küçük boy"
+        },
+        {
+          "name": "Domates salçası",
+          "amount": "1/2 tatlı kaşığı"
+        },
+        {
+          "name": "Biber salçası",
+          "amount": "1/2 yemek kaşığı"
+        },
+        {
+          "name": "Sıvı yağ",
+          "amount": "1,5 yemek kaşığı"
+        },
+        {
+          "name": "Pul biber",
+          "amount": "1/2 çay kaşığı"
+        },
+        {
+          "name": "Tuz",
+          "amount": "1/2 çay kaşığı"
+        },
+        {
+          "name": "Karabiber",
+          "amount": "1/2 çay kaşığı"
+        },
+        {
+          "name": "Su",
+          "amount": "1 su bardağı"
+        },
+        {
+          "name": "Fırın poşeti",
+          "amount": "1 adet"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Fırını 190 dereceye ısıt, fasulyenin suyunu süz.",
+          "image": null
+        },
+        {
+          "text": "Soğanı yemeklik doğra, eti küçük küp kes.",
+          "image": null
+        },
+        {
+          "text": "Fasulyeyi, eti, soğanı, salçaları, yağı, baharatları ve suyu fırın poşetine koy.",
+          "image": null
+        },
+        {
+          "text": "Poşetin ağzını bağla ve malzemeler karışana kadar çalkala.",
+          "image": null
+        },
+        {
+          "text": "Poşeti fırın tepsisine koy, 90 dakika pişir ve sıcak servis et.",
+          "image": null
+        }
+      ],
+      "sourceUrl": "https://yemek.com/tarif/firin-posetinde-kuru-fasulye/"
+    },
+    {
       "id": "tek-tencerede-domatesli-makarna",
       "title": "Tek Tencerede Sebzeli Makarna",
       "method": "pot",
@@ -770,23 +786,19 @@
       ],
       "steps": [
         {
-          "text": "Domates, biber, sarımsak, soğan ve maydanozu ince doğra.",
+          "text": "Domates, biber, soğan, sarımsak ve maydanozu doğra.",
           "image": null
         },
         {
-          "text": "Hepsini zeytinyağıyla tencerede birkaç dakika sotele.",
+          "text": "Çiğ makarna dahil bütün malzemeyi tencereye koy ve 3 su bardağı sıcak suyu ekle.",
           "image": null
         },
         {
-          "text": "Çiğ makarnayı, salçayı ve baharatları ekle, 1 su bardağı sıcak su döküp kaynat.",
+          "text": "Kapağı açık, orta ateşte ara ara karıştırarak 12-15 dakika pişir.",
           "image": null
         },
         {
-          "text": "Makarna suyu çektikçe kalan sıcak suyu azar azar ekle.",
-          "image": null
-        },
-        {
-          "text": "Makarna yumuşayınca ocaktan al ve servis et.",
+          "text": "Su çekilip makarna yumuşayınca ocaktan al ve servis et.",
           "image": null
         }
       ],
@@ -817,12 +829,8 @@
           "amount": "4 yemek kaşığı"
         },
         {
-          "name": "Tereyağı",
-          "amount": "2 yemek kaşığı"
-        },
-        {
           "name": "Sıcak su",
-          "amount": "2 su bardağı"
+          "amount": "2,5 su bardağı"
         },
         {
           "name": "Krema",
@@ -843,19 +851,19 @@
       ],
       "steps": [
         {
-          "text": "Mantar ve sarımsağı dilimle, maydanozu ince kıy.",
+          "text": "Mantar ve sarımsağı dilimle, maydanozu kıy.",
           "image": null
         },
         {
-          "text": "Geniş, derin bir tencerede yağ ve tereyağını kızdır; mantar ve sarımsağı tuzla renk alana kadar sotele.",
+          "text": "Çiğ makarnayı, mantarı, sarımsağı, zeytinyağını, tuzu ve sıcak suyu tencereye koy.",
           "image": null
         },
         {
-          "text": "Çiğ makarnayı ekleyip 1-2 dakika çevir, sıcak suyu dök, kapağı kapatıp kısık ateşte pişir.",
+          "text": "Kapağı açık, orta ateşte ara ara karıştırarak 10-12 dakika pişir.",
           "image": null
         },
         {
-          "text": "Su çekilince kremayı ekle, ateşi aç; kıvam gelince maydanozu karıştırıp ocaktan al.",
+          "text": "Kremayı ekle, 2-3 dakika kaynatıp maydanozu karıştır.",
           "image": null
         },
         {
@@ -869,7 +877,7 @@
       "id": "iki-kisilik-mercimek-corbasi",
       "title": "İki Kişilik Mercimek Çorbası",
       "method": "pot",
-      "durationMinutes": 30,
+      "durationMinutes": 35,
       "servings": 2,
       "coverImage": "images/iki-kisilik-mercimek-corbasi/cover.jpg",
       "ingredients": [
@@ -880,10 +888,6 @@
         {
           "name": "Soğan",
           "amount": "1/2 adet"
-        },
-        {
-          "name": "Tereyağı",
-          "amount": "1 çay kaşığı"
         },
         {
           "name": "Sıvı yağ",
@@ -912,23 +916,19 @@
       ],
       "steps": [
         {
-          "text": "Doğranmış soğanı tereyağı ve sıvı yağla tencerede pembeleşene kadar kavur.",
+          "text": "Soğanı küçük doğra, mercimeği yıka.",
           "image": null
         },
         {
-          "text": "Yıkanmış mercimeği ekleyip karıştır.",
+          "text": "Mercimeği, soğanı, yağı, suyu, tuzu ve karabiberi tencereye koy.",
           "image": null
         },
         {
-          "text": "Suyu, tuzu ve karabiberi ekleyip kaynat.",
+          "text": "Kaynayınca ateşi kıs ve mercimek dağılana kadar 25 dakika pişir.",
           "image": null
         },
         {
-          "text": "Mercimek tamamen yumuşayınca blenderdan geçir.",
-          "image": null
-        },
-        {
-          "text": "Pul biber serpip limonla servis et.",
+          "text": "Kaşıkla iyice karıştır, pul biber serpip limonla servis et.",
           "image": null
         }
       ],
@@ -938,37 +938,37 @@
       "id": "tek-tencere-tavuklu-mantarli-pilav",
       "title": "Tek Tencere Tavuklu Mantarlı Pilav",
       "method": "pot",
-      "durationMinutes": 45,
+      "durationMinutes": 40,
       "servings": 2,
       "coverImage": "images/tek-tencere-tavuklu-mantarli-pilav/cover.jpg",
       "ingredients": [
         {
-          "name": "Tavuk baget",
-          "amount": "2 adet"
+          "name": "Tavuk göğsü",
+          "amount": "200 g"
         },
         {
-          "name": "Baldo pirinç (ıslatılmış)",
+          "name": "Baldo pirinç (yıkanmış)",
           "amount": "3/4 su bardağı"
-        },
-        {
-          "name": "Soğan",
-          "amount": "1/2 adet"
         },
         {
           "name": "Kültür mantarı",
           "amount": "150 g"
         },
         {
-          "name": "Sıvı yağ",
-          "amount": "1 yemek kaşığı"
+          "name": "Soğan",
+          "amount": "1/2 adet"
         },
         {
           "name": "Tereyağı",
           "amount": "1 yemek kaşığı"
         },
         {
-          "name": "Su",
-          "amount": "1 su bardağı"
+          "name": "Sıvı yağ",
+          "amount": "1 yemek kaşığı"
+        },
+        {
+          "name": "Sıcak su",
+          "amount": "1,5 su bardağı"
         },
         {
           "name": "Tuz",
@@ -985,23 +985,19 @@
       ],
       "steps": [
         {
-          "text": "Geniş bir tencerede yağı kızdır, bagetleri iki yüzü kızarana kadar çevir, kapağı kapatıp biraz pişir ve tabağa al.",
+          "text": "Tavuğu küp, mantarı dilim, soğanı ince doğra.",
           "image": null
         },
         {
-          "text": "Aynı tencerede soğanı kavur, mantarları ekle.",
+          "text": "Hepsini pirinç, yağlar, baharatlar ve sıcak suyla birlikte tencereye koy.",
           "image": null
         },
         {
-          "text": "Pirinci ve tereyağını ekleyip tereyağı eriyene kadar karıştır.",
+          "text": "Kaynayınca ateşi kıs, kapağı kapatıp su çekilene kadar 18-20 dakika pişir.",
           "image": null
         },
         {
-          "text": "Baharatları ve suyu ekle, bagetleri tencereye geri koy.",
-          "image": null
-        },
-        {
-          "text": "Kısık ateşte su çekilene kadar pişir ve 10 dakika demlendir.",
+          "text": "Ocaktan alıp 10 dakika demlendir.",
           "image": null
         }
       ],
@@ -1058,23 +1054,19 @@
       ],
       "steps": [
         {
-          "text": "Soğanı ince doğra, derin bir tencerede zeytinyağı ve biraz tuzla renk vermeden sotele.",
+          "text": "Soğanı ve mantarı doğra, ıspanağı iri kıy.",
           "image": null
         },
         {
-          "text": "Mantarları ekleyip yüksek ateşte kızart, ardından nohudu ekle.",
+          "text": "Ispanak ve limon dışındaki bütün malzemeyi sıcak suyla tencereye koy.",
           "image": null
         },
         {
-          "text": "Ateşi kıs, salça ve baharatları ekleyip kavur.",
+          "text": "Kaynayınca ateşi kıs ve 15 dakika pişir.",
           "image": null
         },
         {
-          "text": "Malzemeyi geçmeyecek kadar sıcak su ekle ve kısık ateşte 10 dakika pişir.",
-          "image": null
-        },
-        {
-          "text": "Ispanak ve limon suyunu ekleyip karıştır, ocaktan alıp 5-10 dakika dinlendir.",
+          "text": "Ispanağı ekle, 3 dakika daha pişirip limon suyunu karıştır.",
           "image": null
         }
       ],
@@ -1084,7 +1076,7 @@
       "id": "sebzeli-tencere-kebabi",
       "title": "Sebzeli Tencere Kebabı",
       "method": "pot",
-      "durationMinutes": 55,
+      "durationMinutes": 90,
       "servings": 2,
       "coverImage": "images/sebzeli-tencere-kebabi/cover.jpg",
       "ingredients": [
@@ -1130,99 +1122,34 @@
         },
         {
           "name": "Su",
-          "amount": "1/2 su bardağı"
+          "amount": "1 su bardağı"
         }
       ],
       "steps": [
         {
-          "text": "Eti tencerede suyunu salıp çekene kadar pişir.",
+          "text": "Patates, havuç, biber ve soğanı iri küp doğra, sarımsağı ez.",
           "image": null
         },
         {
-          "text": "Yağ, soğan ve sarımsağı ekle; soğan renk alınca salçayı karıştır.",
+          "text": "Eti ve bütün sebzeleri tencereye koy; salçayı yağ, su ve baharatla karıştırıp üstüne dök.",
           "image": null
         },
         {
-          "text": "Küp doğranmış patates ve havucu, ardından biberleri ekle.",
+          "text": "Kapağı kapatıp kaynamaya başlayınca ateşi kıs.",
           "image": null
         },
         {
-          "text": "Tuz, karabiber ve suyu ekleyip et ve sebzeler pişene kadar kısık ateşte pişir.",
+          "text": "Et yumuşayana kadar kısık ateşte 70-80 dakika pişir.",
           "image": null
         }
       ],
       "sourceUrl": "https://yemek.com/tarif/sebzeli-tencere-kebabi/"
     },
     {
-      "id": "pirincli-sulu-kofte",
-      "title": "Pirinçli Sulu Köfte",
-      "method": "pot",
-      "durationMinutes": 40,
-      "servings": 2,
-      "coverImage": "images/pirincli-sulu-kofte/cover.jpg",
-      "ingredients": [
-        {
-          "name": "Kıyma",
-          "amount": "300 g"
-        },
-        {
-          "name": "Rendelenmiş soğan",
-          "amount": "1 adet"
-        },
-        {
-          "name": "Pirinç",
-          "amount": "1 çay bardağı"
-        },
-        {
-          "name": "Tuz, karabiber, kuru nane, kekik",
-          "amount": "1'er çay kaşığı"
-        },
-        {
-          "name": "Patates",
-          "amount": "2 adet"
-        },
-        {
-          "name": "Sıvı yağ",
-          "amount": "3 yemek kaşığı"
-        },
-        {
-          "name": "Domates salçası",
-          "amount": "1 yemek kaşığı"
-        },
-        {
-          "name": "Sıcak su",
-          "amount": "3 su bardağı"
-        }
-      ],
-      "steps": [
-        {
-          "text": "Kıyma, soğan, pirinç ve baharatları yoğurup ceviz büyüklüğünde yuvarla.",
-          "image": null
-        },
-        {
-          "text": "Tencerede yağ ve salçayı kavur.",
-          "image": null
-        },
-        {
-          "text": "Küp doğranmış patatesleri ekleyip birkaç dakika çevir.",
-          "image": null
-        },
-        {
-          "text": "Sıcak suyu ekleyip kaynat.",
-          "image": null
-        },
-        {
-          "text": "Köfteleri at, ateşi kıs ve yaklaşık 20 dakika pişir.",
-          "image": null
-        }
-      ],
-      "sourceUrl": "https://yemek.com/tarif/pirincli-sulu-kofte/"
-    },
-    {
       "id": "alacatene",
       "title": "Alacatene (Bulgurlu Yeşil Mercimek)",
       "method": "pot",
-      "durationMinutes": 40,
+      "durationMinutes": 50,
       "servings": 2,
       "coverImage": "images/alacatene/cover.jpg",
       "ingredients": [
@@ -1265,112 +1192,23 @@
       ],
       "steps": [
         {
-          "text": "Doğranmış soğanı yağda pembeleşene kadar kavur, salçayı ekleyip kavurmaya devam et.",
+          "text": "Soğanı küçük doğra, mercimeği ve bulguru yıka.",
           "image": null
         },
         {
-          "text": "Yıkanmış mercimek ve bulguru ekleyip hafifçe kavur.",
+          "text": "Kuru biber dışındaki bütün malzemeyi suyla tencereye koy ve salçayı karıştır.",
           "image": null
         },
         {
-          "text": "Suyu ve tuzu ekle, kısık ateşte mercimek yumuşayana kadar pişir.",
+          "text": "Kaynayınca ateşi kıs, kapağı aralık bırakıp 40 dakika pişir.",
           "image": null
         },
         {
-          "text": "Pişmeye yakın kuru biberleri ekle, isteğe göre pul biberle sıcak servis et.",
+          "text": "Kuru biberleri ekle, 5 dakika daha pişirip pul biberle servis et.",
           "image": null
         }
       ],
       "sourceUrl": "https://yemek.com/tarif/alacatene"
-    },
-    {
-      "id": "tencerede-patates-oturtma",
-      "title": "Tencerede Patates Oturtma",
-      "method": "pot",
-      "durationMinutes": 40,
-      "servings": 2,
-      "coverImage": "images/tencerede-patates-oturtma/cover.jpg",
-      "ingredients": [
-        {
-          "name": "Patates",
-          "amount": "2 orta boy"
-        },
-        {
-          "name": "Kıyma",
-          "amount": "200 g"
-        },
-        {
-          "name": "Soğan",
-          "amount": "1/2 adet"
-        },
-        {
-          "name": "Sarımsak",
-          "amount": "1 diş"
-        },
-        {
-          "name": "Yeşil biber",
-          "amount": "1 adet"
-        },
-        {
-          "name": "Kırmızı biber",
-          "amount": "1/2 adet"
-        },
-        {
-          "name": "Domates",
-          "amount": "1 adet"
-        },
-        {
-          "name": "Domates salçası",
-          "amount": "1/2 yemek kaşığı"
-        },
-        {
-          "name": "Biber salçası",
-          "amount": "1/2 yemek kaşığı"
-        },
-        {
-          "name": "Zeytinyağı",
-          "amount": "1/4 çay bardağı"
-        },
-        {
-          "name": "Tuz",
-          "amount": "1 çay kaşığı"
-        },
-        {
-          "name": "Toz kırmızı biber, pul biber, karabiber",
-          "amount": "1/2'şer çay kaşığı"
-        },
-        {
-          "name": "Sıcak su",
-          "amount": "1,5 su bardağı"
-        },
-        {
-          "name": "Maydanoz",
-          "amount": "birkaç dal"
-        }
-      ],
-      "steps": [
-        {
-          "text": "Tencerede yağı ısıtıp kıymayı kavur, soğanı, ardından biberleri ve sarımsağı ekle.",
-          "image": null
-        },
-        {
-          "text": "Domatesi, salçaları ve baharatları ekleyip 1 su bardağı sıcak su dök, ateşi kıs.",
-          "image": null
-        },
-        {
-          "text": "Sosun yarısını bir tabağa al, tencerede kalanın üstüne ince dilimlenmiş patateslerin yarısını diz.",
-          "image": null
-        },
-        {
-          "text": "Ayırdığın sosu yay, kalan patatesleri diz ve yarım su bardağı sıcak su ekle.",
-          "image": null
-        },
-        {
-          "text": "Patatesler yumuşayana kadar kısık ateşte pişir, maydanozla servis et.",
-          "image": null
-        }
-      ],
-      "sourceUrl": "https://yemek.com/tarif/tencerede-patates-oturtma/"
     },
     {
       "id": "sebzeli-tavuk-baget-yemegi",
@@ -1431,23 +1269,173 @@
       ],
       "steps": [
         {
-          "text": "Tencerede zeytinyağını ısıt, bagetleri iki yüzü kızarana kadar çevir.",
+          "text": "Soğan, havuç, patates ve biberi iri doğra.",
           "image": null
         },
         {
-          "text": "Doğranmış soğan ve salçayı ekleyip 2 dakika kavur.",
+          "text": "Bagetleri ve bütün sebzeleri tencereye koy.",
           "image": null
         },
         {
-          "text": "Havuç ve biberi, ardından patates ve bezelyeyi ekleyip karıştır.",
+          "text": "Salçayı yağ, baharat ve suyla karıştırıp tencereye dök; su malzemeyi örtsün.",
           "image": null
         },
         {
-          "text": "Baharatları ve üzerini örtecek kadar su ekle, kısık ateşte yaklaşık 45 dakika pişir.",
+          "text": "Kaynayınca ateşi kıs, kapağı kapatıp 45 dakika pişir.",
           "image": null
         }
       ],
       "sourceUrl": "https://yemek.com/tarif/sebzeli-tavuk-baget-yemegi/"
+    },
+    {
+      "id": "zeytinyagli-taze-fasulye",
+      "title": "Pratik Zeytinyağlı Taze Fasulye",
+      "method": "pot",
+      "durationMinutes": 75,
+      "servings": 2,
+      "coverImage": "images/zeytinyagli-taze-fasulye/cover.jpg",
+      "ingredients": [
+        {
+          "name": "Taze fasulye",
+          "amount": "250 g"
+        },
+        {
+          "name": "Soğan",
+          "amount": "1 küçük boy"
+        },
+        {
+          "name": "Sarımsak",
+          "amount": "1 diş"
+        },
+        {
+          "name": "Domates",
+          "amount": "1 küçük boy"
+        },
+        {
+          "name": "Biber salçası",
+          "amount": "1/2 tatlı kaşığı"
+        },
+        {
+          "name": "Domates salçası",
+          "amount": "1/2 tatlı kaşığı"
+        },
+        {
+          "name": "Pul biber",
+          "amount": "1/2 tatlı kaşığı"
+        },
+        {
+          "name": "Tuz",
+          "amount": "1/2 tatlı kaşığı"
+        },
+        {
+          "name": "Karabiber",
+          "amount": "1/2 çay kaşığı"
+        },
+        {
+          "name": "Toz şeker",
+          "amount": "1/2 tatlı kaşığı"
+        },
+        {
+          "name": "Zeytinyağı",
+          "amount": "1/2 çay bardağı"
+        },
+        {
+          "name": "Su",
+          "amount": "1/2 çay bardağı"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Fasulyelerin uçlarını ayıkla ve 3-4 cm boyunda doğra.",
+          "image": null
+        },
+        {
+          "text": "Soğanı, sarımsağı ve domatesi küçük doğra.",
+          "image": null
+        },
+        {
+          "text": "Fasulyenin yarısını tencereye koy, doğranmış malzemeleri, salçaları ve baharatları üstüne ekle, kalan fasulyeyi en üste koy.",
+          "image": null
+        },
+        {
+          "text": "Zeytinyağını gezdir, suyu ekle ve kapağı kapalı tencereyi kaynat.",
+          "image": null
+        },
+        {
+          "text": "Ocağı en kısığa al ve 60 dakika pişir.",
+          "image": null
+        }
+      ],
+      "sourceUrl": "https://yemek.com/tarif/pratik-zeytinyagli-taze-fasulye/"
+    },
+    {
+      "id": "portakalli-zeytinyagli-pirasa",
+      "title": "Portakallı Zeytinyağlı Pırasa",
+      "method": "pot",
+      "durationMinutes": 50,
+      "servings": 2,
+      "coverImage": "images/portakalli-zeytinyagli-pirasa/cover.jpg",
+      "ingredients": [
+        {
+          "name": "Pırasa",
+          "amount": "250 g"
+        },
+        {
+          "name": "Havuç",
+          "amount": "1 adet"
+        },
+        {
+          "name": "Pirinç",
+          "amount": "1 yemek kaşığı"
+        },
+        {
+          "name": "Taze sıkılmış portakal suyu",
+          "amount": "1/2 su bardağı"
+        },
+        {
+          "name": "Limon suyu",
+          "amount": "1/2 limon"
+        },
+        {
+          "name": "Su",
+          "amount": "1/2 su bardağı"
+        },
+        {
+          "name": "Zeytinyağı",
+          "amount": "1/2 çay bardağı"
+        },
+        {
+          "name": "Toz şeker",
+          "amount": "1/2 tatlı kaşığı"
+        },
+        {
+          "name": "Tuz",
+          "amount": "3/4 çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Pırasayı yıkayıp 2 cm verev doğra, havucu soyup ince dilimle.",
+          "image": null
+        },
+        {
+          "text": "Pırasayı ve havucu geniş bir tencereye yay, yıkanmış pirinci üstüne serp.",
+          "image": null
+        },
+        {
+          "text": "Portakal suyunu, limon suyunu, suyu, şekeri, tuzu ve zeytinyağını tencereye ekle.",
+          "image": null
+        },
+        {
+          "text": "Kapağı kapat ve kısık ateşte 30 dakika pişir.",
+          "image": null
+        },
+        {
+          "text": "Tencerede ılımaya bırak ve ılık ya da soğuk servis et.",
+          "image": null
+        }
+      ],
+      "sourceUrl": "https://yemek.com/tarif/zeytinyagli-pirasa/"
     }
   ]
 }
