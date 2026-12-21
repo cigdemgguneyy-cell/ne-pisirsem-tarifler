@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "recipes": [
     {
       "id": "firinda-tavuk-patates",
@@ -736,6 +736,383 @@
       "sourceUrl": "https://yemek.com/tarif/firin-posetinde-kuru-fasulye/"
     },
     {
+      "id": "firinda-sebzeli-cipura",
+      "title": "Fırında Sebzeli Çipura",
+      "method": "oven",
+      "durationMinutes": 55,
+      "servings": 2,
+      "coverImage": "images/firinda-sebzeli-cipura/cover.jpg",
+      "ingredients": [
+        {
+          "name": "Çipura (temizlenmiş, bütün)",
+          "amount": "2 adet"
+        },
+        {
+          "name": "Havuç",
+          "amount": "1 adet (orta boy)"
+        },
+        {
+          "name": "Patates",
+          "amount": "1 adet (orta boy)"
+        },
+        {
+          "name": "Arpacık soğan",
+          "amount": "12 adet"
+        },
+        {
+          "name": "Kuru soğan",
+          "amount": "1 adet"
+        },
+        {
+          "name": "Sarımsak",
+          "amount": "2 diş"
+        },
+        {
+          "name": "Limon",
+          "amount": "1 adet"
+        },
+        {
+          "name": "Defne yaprağı",
+          "amount": "4 adet"
+        },
+        {
+          "name": "Zeytinyağı",
+          "amount": "1 çay bardağı"
+        },
+        {
+          "name": "Tuz",
+          "amount": "1 tutam"
+        },
+        {
+          "name": "Karabiber",
+          "amount": "1 tutam"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Patates ve havucu iri küp doğra, kuru soğanı iri doğra, limonu halka halka kes ve sarımsakları ikiye böl.",
+          "image": null
+        },
+        {
+          "text": "Sebzeleri, arpacık soğanları, sarımsağı ve defne yapraklarını bir kapta yarım çay bardağı zeytinyağıyla karıştır.",
+          "image": null
+        },
+        {
+          "text": "Tepsiye pişirme kâğıdı ser, balıkları ortaya koy, sebzeleri etrafına diz ve limon halkalarını balıkların arasına yerleştir.",
+          "image": null
+        },
+        {
+          "text": "Kalan zeytinyağını balıkların üstüne gezdir ve tüm tepsiye tuz ve karabiber serp.",
+          "image": null
+        },
+        {
+          "text": "Üstünü bir pişirme kâğıdıyla daha kapatıp kenarlarını kıvır ve önceden ısıtılmış 180°C fırında 45 dakika pişir.",
+          "image": null
+        }
+      ],
+      "sourceUrl": "https://yemek.com/tarif/firinda-sebzeli-cipura/"
+    },
+    {
+      "id": "firinda-kusbasi-tava",
+      "title": "Fırında Kuşbaşı Tava",
+      "method": "oven",
+      "durationMinutes": 30,
+      "servings": 2,
+      "coverImage": "images/firinda-kusbasi-tava/cover.jpg",
+      "ingredients": [
+        {
+          "name": "Kuzu ya da dana kuşbaşı (küçük doğranmış)",
+          "amount": "200 g"
+        },
+        {
+          "name": "Soğan",
+          "amount": "1 adet"
+        },
+        {
+          "name": "Sivri biber",
+          "amount": "2 adet"
+        },
+        {
+          "name": "Domates",
+          "amount": "1 adet (büyük boy)"
+        },
+        {
+          "name": "Sarımsak",
+          "amount": "1 diş"
+        },
+        {
+          "name": "Zeytinyağı",
+          "amount": "3 yemek kaşığı"
+        },
+        {
+          "name": "Tuz",
+          "amount": "1 çay kaşığı"
+        },
+        {
+          "name": "Karabiber",
+          "amount": "1 çay kaşığı"
+        },
+        {
+          "name": "Pul biber",
+          "amount": "1 çay kaşığı"
+        },
+        {
+          "name": "Toz kırmızı biber",
+          "amount": "1 çay kaşığı"
+        },
+        {
+          "name": "Kekik",
+          "amount": "1 çay kaşığı"
+        },
+        {
+          "name": "Kimyon",
+          "amount": "1 çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Fırını 200°C'ye ısıt.",
+          "image": null
+        },
+        {
+          "text": "Soğanı küçük küp, domatesi biraz daha iri doğra, biberlerin çekirdeğini çıkarıp verev dilimle ve sarımsağı ince kıy.",
+          "image": null
+        },
+        {
+          "text": "Bir kapta eti, sebzeleri, baharatları ve zeytinyağını iyice karıştır.",
+          "image": null
+        },
+        {
+          "text": "Karışımı fırın tepsisine yay ve 200°C fırında 20 dakika pişir.",
+          "image": null
+        },
+        {
+          "text": "Pide ya da pilavla sıcak servis et.",
+          "image": null
+        }
+      ],
+      "sourceUrl": "https://yemek.com/tarif/kusbasi-tava/"
+    },
+    {
+      "id": "guvecte-sucuk",
+      "title": "Güveçte Sebzeli Sucuk",
+      "method": "oven",
+      "durationMinutes": 30,
+      "servings": 2,
+      "coverImage": "images/guvecte-sucuk/cover.jpg",
+      "ingredients": [
+        {
+          "name": "Sucuk",
+          "amount": "150 g"
+        },
+        {
+          "name": "Domates",
+          "amount": "2 adet (orta boy)"
+        },
+        {
+          "name": "Sivri biber",
+          "amount": "3 adet"
+        },
+        {
+          "name": "Kırmızı soğan",
+          "amount": "1 adet (küçük boy)"
+        },
+        {
+          "name": "Zeytinyağı",
+          "amount": "1 yemek kaşığı"
+        },
+        {
+          "name": "Karabiber",
+          "amount": "1 çay kaşığı"
+        },
+        {
+          "name": "Tuz",
+          "amount": "1 çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Fırını fansız ayarda 180°C'ye ısıt.",
+          "image": null
+        },
+        {
+          "text": "Domatesleri dilimle, biberleri orta boy doğra, soğanı orta kalınlıkta halka kes ve sucuğu ince dilimle.",
+          "image": null
+        },
+        {
+          "text": "Sebzeleri ve sucuğu bir güvece ya da küçük fırın kabına diz.",
+          "image": null
+        },
+        {
+          "text": "Üstüne zeytinyağı gezdir, tuz ve karabiber serp.",
+          "image": null
+        },
+        {
+          "text": "180°C fırında sucuk ve sebzeler pişene kadar 20 dakika pişir.",
+          "image": null
+        }
+      ],
+      "sourceUrl": "https://yemek.com/tarif/guvecte-sucuk/"
+    },
+    {
+      "id": "firinda-limonlu-tavuk-but-havuc-nohut",
+      "title": "Fırında Limonlu Tavuk But, Havuç ve Nohut",
+      "method": "oven",
+      "durationMinutes": 55,
+      "servings": 2,
+      "coverImage": "images/firinda-limonlu-tavuk-but-havuc-nohut/cover.jpg",
+      "ingredients": [
+        {
+          "name": "Kemikli, derili tavuk but (kalçalı)",
+          "amount": "2 adet (yaklaşık 400 g)"
+        },
+        {
+          "name": "Limon (ince dilimlenmiş)",
+          "amount": "1 adet"
+        },
+        {
+          "name": "Havuç",
+          "amount": "2 adet"
+        },
+        {
+          "name": "Konserve nohut (süzülmüş)",
+          "amount": "1 su bardağı"
+        },
+        {
+          "name": "Zeytinyağı",
+          "amount": "1,5 yemek kaşığı"
+        },
+        {
+          "name": "Kimyon",
+          "amount": "çeyrek çay kaşığı"
+        },
+        {
+          "name": "Pul biber",
+          "amount": "çeyrek çay kaşığı"
+        },
+        {
+          "name": "Toz kırmızı biber",
+          "amount": "çeyrek çay kaşığı"
+        },
+        {
+          "name": "Zahter",
+          "amount": "çeyrek çay kaşığı"
+        },
+        {
+          "name": "Tarçın çubuğu",
+          "amount": "1 adet (küçük)"
+        },
+        {
+          "name": "Tuz",
+          "amount": "1 tutam"
+        },
+        {
+          "name": "Karabiber",
+          "amount": "1 tutam"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Fırını 230°C'ye ısıt ve tepsiye pişirme kâğıdı ser.",
+          "image": null
+        },
+        {
+          "text": "Limon dilimlerini tepsinin bir yarısına diz, tavukları derisi üstte kalacak şekilde üstlerine koy, yarım yemek kaşığı zeytinyağı sür ve kimyon, pul biber, toz biber, tuz ve karabiber serp.",
+          "image": null
+        },
+        {
+          "text": "Havuçları ince ve verev dilimle, tepsinin ortasında yarım yemek kaşığı zeytinyağı, zahter ve tuzla karıştır ve tarçını üstüne bırak.",
+          "image": null
+        },
+        {
+          "text": "Tepsiyi fırının üst rafında 40 dakika pişir.",
+          "image": null
+        },
+        {
+          "text": "Nohudu kalan zeytinyağı, tuz ve karabiberle tepsinin boş kısmına yay, 5 dakika daha pişir ve tarçını çıkarıp servis et.",
+          "image": null
+        }
+      ],
+      "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/spiced-lemony-chicken-and-chickpeas-sheet-pan-dinner-3543899"
+    },
+    {
+      "id": "firinda-hellimli-sebzeli-mantar",
+      "title": "Fırında Hellimli Sebzeli Mantar",
+      "method": "oven",
+      "durationMinutes": 45,
+      "servings": 2,
+      "coverImage": "images/firinda-hellimli-sebzeli-mantar/cover.jpg",
+      "ingredients": [
+        {
+          "name": "Kestane ve kültür mantarı karışımı",
+          "amount": "300 g"
+        },
+        {
+          "name": "Arpacık soğan (soyulmuş)",
+          "amount": "yarım su bardağı"
+        },
+        {
+          "name": "Sarımsak",
+          "amount": "2 diş"
+        },
+        {
+          "name": "Yeşil biber",
+          "amount": "1 adet"
+        },
+        {
+          "name": "Domates (soyulmuş)",
+          "amount": "2 adet"
+        },
+        {
+          "name": "Hellim peyniri",
+          "amount": "5 dilim"
+        },
+        {
+          "name": "Sıvı yağ",
+          "amount": "1,5 yemek kaşığı"
+        },
+        {
+          "name": "Tereyağı",
+          "amount": "1 yemek kaşığı"
+        },
+        {
+          "name": "Tuz",
+          "amount": "yarım çay kaşığı"
+        },
+        {
+          "name": "Karabiber",
+          "amount": "yarım çay kaşığı"
+        },
+        {
+          "name": "Kekik",
+          "amount": "yarım tatlı kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Fırını 200°C'ye ısıt.",
+          "image": null
+        },
+        {
+          "text": "Mantarların saplarını ayır, domatesleri küp doğra, biberi halka kes ve sarımsakları dilimle.",
+          "image": null
+        },
+        {
+          "text": "Mantarları, arpacık soğanları, sarımsağı, biberi, domatesi, sıvı yağı, tuzu, karabiberi ve kekiği fırın kabında karıştır ve tereyağını küçük parçalar halinde üstüne dağıt.",
+          "image": null
+        },
+        {
+          "text": "200°C fırında 25 dakika pişir.",
+          "image": null
+        },
+        {
+          "text": "Hellim dilimlerini üstüne yerleştir ve 10 dakika daha pişirip sıcak servis et.",
+          "image": null
+        }
+      ],
+      "sourceUrl": "https://yemek.com/tarif/firinda-sebzeli-mantar/"
+    },
+    {
       "id": "tek-tencerede-domatesli-makarna",
       "title": "Tek Tencerede Sebzeli Makarna",
       "method": "pot",
@@ -1436,6 +1813,407 @@
         }
       ],
       "sourceUrl": "https://yemek.com/tarif/zeytinyagli-pirasa/"
+    },
+    {
+      "id": "tencerede-balik-bugulama",
+      "title": "Tencerede Balık Buğulama",
+      "method": "pot",
+      "durationMinutes": 50,
+      "servings": 2,
+      "coverImage": "images/tencerede-balik-bugulama/cover.jpg",
+      "ingredients": [
+        {
+          "name": "Çupra (temizlenmiş, bütün)",
+          "amount": "2 adet"
+        },
+        {
+          "name": "Patates",
+          "amount": "1 adet"
+        },
+        {
+          "name": "Soğan",
+          "amount": "1 adet"
+        },
+        {
+          "name": "Domates",
+          "amount": "1 adet"
+        },
+        {
+          "name": "Yeşil biber",
+          "amount": "1 adet"
+        },
+        {
+          "name": "Limon",
+          "amount": "1 adet"
+        },
+        {
+          "name": "Sarımsak",
+          "amount": "3 diş"
+        },
+        {
+          "name": "Domates salçası",
+          "amount": "1 yemek kaşığı"
+        },
+        {
+          "name": "Su",
+          "amount": "yarım su bardağı"
+        },
+        {
+          "name": "Zeytinyağı",
+          "amount": "2 yemek kaşığı"
+        },
+        {
+          "name": "Kekik",
+          "amount": "1 çay kaşığı"
+        },
+        {
+          "name": "Pul biber",
+          "amount": "1 çay kaşığı"
+        },
+        {
+          "name": "Tuz",
+          "amount": "1 çay kaşığı"
+        },
+        {
+          "name": "Defne yaprağı",
+          "amount": "1 adet"
+        },
+        {
+          "name": "Maydanoz (kıyılmış)",
+          "amount": "1 tutam"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Patatesi, soğanı, domatesi, biberi ve limonu halka halka dilimle ve sarımsağı ez.",
+          "image": null
+        },
+        {
+          "text": "Tencerenin dibine zeytinyağını koy, patates ve soğan halkalarını yay, balıkları üstüne yerleştir ve limon, domates ve biberi ekle.",
+          "image": null
+        },
+        {
+          "text": "Bir kapta salçayı yarım su bardağı suyla aç, sarımsak, kekik, pul biber ve tuzu karıştırıp tencereye dök ve defneyi ekle.",
+          "image": null
+        },
+        {
+          "text": "Balıkların üstünü pişirme kâğıdıyla örtüp tencerenin kapağını kapat ve kısık ateşte 30 dakika pişir.",
+          "image": null
+        },
+        {
+          "text": "10 dakika dinlendir ve maydanoz serpip servis et.",
+          "image": null
+        }
+      ],
+      "sourceUrl": "https://yemek.com/tarif/balik-bugulama/"
+    },
+    {
+      "id": "tencerede-etli-nohut",
+      "title": "Tencerede Etli Nohut",
+      "method": "pot",
+      "durationMinutes": 90,
+      "servings": 2,
+      "coverImage": "images/tencerede-etli-nohut/cover.jpg",
+      "ingredients": [
+        {
+          "name": "Dana kuşbaşı (küçük doğranmış)",
+          "amount": "150 g"
+        },
+        {
+          "name": "Konserve nohut (süzülmüş)",
+          "amount": "200 g"
+        },
+        {
+          "name": "Soğan",
+          "amount": "yarım adet"
+        },
+        {
+          "name": "Yeşil biber",
+          "amount": "yarım adet"
+        },
+        {
+          "name": "Kırmızı biber",
+          "amount": "yarım adet"
+        },
+        {
+          "name": "Zeytinyağı",
+          "amount": "1,5 yemek kaşığı"
+        },
+        {
+          "name": "Tereyağı",
+          "amount": "yarım yemek kaşığı"
+        },
+        {
+          "name": "Domates salçası",
+          "amount": "yarım yemek kaşığı"
+        },
+        {
+          "name": "Tuz",
+          "amount": "yarım çay kaşığı"
+        },
+        {
+          "name": "Pul biber",
+          "amount": "yarım çay kaşığı"
+        },
+        {
+          "name": "Toz kırmızı biber",
+          "amount": "yarım çay kaşığı"
+        },
+        {
+          "name": "Sıcak su",
+          "amount": "2,5 su bardağı"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Soğanı ince doğra, biberleri küçük küp kes ve eti nohut büyüklüğünde doğra.",
+          "image": null
+        },
+        {
+          "text": "Eti, soğanı, biberleri, zeytinyağını, tereyağını, salçayı, baharatları ve tuzu tencereye koy ve sıcak suyu ekleyip karıştır.",
+          "image": null
+        },
+        {
+          "text": "Kapağı kapat ve kaynayınca kısık ateşte et yumuşayana kadar 60 dakika pişir.",
+          "image": null
+        },
+        {
+          "text": "Süzülmüş nohudu ekle ve 20 dakika daha pişir.",
+          "image": null
+        },
+        {
+          "text": "Pilavla sıcak servis et.",
+          "image": null
+        }
+      ],
+      "sourceUrl": "https://yemek.com/tarif/tencerede-etli-nohut-yemegi/"
+    },
+    {
+      "id": "hindistan-cevizli-barbunya-korisi",
+      "title": "Hindistan Cevizli Barbunya Körisi",
+      "method": "pot",
+      "durationMinutes": 30,
+      "servings": 2,
+      "coverImage": "images/hindistan-cevizli-barbunya-korisi/cover.jpg",
+      "ingredients": [
+        {
+          "name": "Konserve barbunya (süzülmüş)",
+          "amount": "1 kutu (400 g)"
+        },
+        {
+          "name": "Hindistan cevizi sütü",
+          "amount": "200 ml"
+        },
+        {
+          "name": "Konserve doğranmış domates",
+          "amount": "200 g"
+        },
+        {
+          "name": "Sebze suyu ya da su",
+          "amount": "yarım su bardağı"
+        },
+        {
+          "name": "Soğan",
+          "amount": "yarım adet"
+        },
+        {
+          "name": "Sarımsak",
+          "amount": "1 diş"
+        },
+        {
+          "name": "Kırmızı kapya biber",
+          "amount": "yarım adet"
+        },
+        {
+          "name": "Zeytinyağı",
+          "amount": "1 yemek kaşığı"
+        },
+        {
+          "name": "Tatlı toz kırmızı biber",
+          "amount": "yarım yemek kaşığı"
+        },
+        {
+          "name": "Kimyon",
+          "amount": "yarım yemek kaşığı"
+        },
+        {
+          "name": "Acı toz biber",
+          "amount": "çeyrek çay kaşığı"
+        },
+        {
+          "name": "Toz şeker",
+          "amount": "1 çay kaşığı"
+        },
+        {
+          "name": "Tuz",
+          "amount": "çeyrek çay kaşığı"
+        },
+        {
+          "name": "Bebek ıspanak",
+          "amount": "1 avuç (25 g)"
+        },
+        {
+          "name": "Kişniş ya da maydanoz (kıyılmış)",
+          "amount": "1,5 yemek kaşığı"
+        },
+        {
+          "name": "Limon suyu",
+          "amount": "yarım yemek kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Soğanı ince doğra, sarımsağı ez ve biberi ince şeritler halinde kes.",
+          "image": null
+        },
+        {
+          "text": "Soğanı, sarımsağı, biberi, barbunyayı, hindistan cevizi sütünü, domatesi, suyu, zeytinyağını, baharatları, şekeri ve tuzu tencereye koyup karıştır.",
+          "image": null
+        },
+        {
+          "text": "Kaynayınca kısık-orta ateşte, ara sıra karıştırarak 20 dakika pişir.",
+          "image": null
+        },
+        {
+          "text": "Ispanağı ekle, 1 dakika karıştırıp ocağı kapat ve kişnişle limon suyunu ekle.",
+          "image": null
+        },
+        {
+          "text": "Pilavla sıcak servis et.",
+          "image": null
+        }
+      ],
+      "sourceUrl": "https://www.recipetineats.com/brazilian-chickpea-curry/"
+    },
+    {
+      "id": "tek-tavada-menemen",
+      "title": "Tek Tavada Menemen",
+      "method": "pot",
+      "durationMinutes": 25,
+      "servings": 2,
+      "coverImage": "images/tek-tavada-menemen/cover.jpg",
+      "ingredients": [
+        {
+          "name": "Yumurta",
+          "amount": "2 adet"
+        },
+        {
+          "name": "Sivri biber",
+          "amount": "2 adet"
+        },
+        {
+          "name": "Domates (orta boy, rendelenmiş)",
+          "amount": "2 adet"
+        },
+        {
+          "name": "Zeytinyağı",
+          "amount": "1 yemek kaşığı"
+        },
+        {
+          "name": "Tereyağı",
+          "amount": "1 yemek kaşığı"
+        },
+        {
+          "name": "Tuz",
+          "amount": "yarım çay kaşığı"
+        },
+        {
+          "name": "Karabiber",
+          "amount": "çeyrek çay kaşığı"
+        },
+        {
+          "name": "Pul biber",
+          "amount": "çeyrek çay kaşığı"
+        },
+        {
+          "name": "Maydanoz (isteğe bağlı)",
+          "amount": "birkaç dal"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Biberleri ince doğra ve domatesleri rendele.",
+          "image": null
+        },
+        {
+          "text": "Biberi, domatesi, zeytinyağını, tereyağını, tuzu, karabiberi ve pul biberi geniş bir tavaya koy.",
+          "image": null
+        },
+        {
+          "text": "Kapağı açık bırak ve orta ateşte domatesin suyu çekilene kadar 12 dakika pişir.",
+          "image": null
+        },
+        {
+          "text": "Yumurtaları kır ve 2-3 dakika karıştırarak pişirip ocaktan al.",
+          "image": null
+        },
+        {
+          "text": "Maydanoz serpip ekmekle sıcak servis et.",
+          "image": null
+        }
+      ],
+      "sourceUrl": "https://yemek.com/tarif/menemen/"
+    },
+    {
+      "id": "kabak-cintmesi",
+      "title": "Kendi Suyunda Kabak Çintmesi",
+      "method": "pot",
+      "durationMinutes": 35,
+      "servings": 2,
+      "coverImage": "images/kabak-cintmesi/cover.jpg",
+      "ingredients": [
+        {
+          "name": "Kabak",
+          "amount": "2 adet"
+        },
+        {
+          "name": "Domates",
+          "amount": "1 adet (orta boy)"
+        },
+        {
+          "name": "Kuru soğan",
+          "amount": "1 adet (küçük boy)"
+        },
+        {
+          "name": "Sarımsak",
+          "amount": "1 diş"
+        },
+        {
+          "name": "Domates salçası",
+          "amount": "1 çay kaşığı"
+        },
+        {
+          "name": "Zeytinyağı",
+          "amount": "çeyrek çay bardağı"
+        },
+        {
+          "name": "Tuz",
+          "amount": "1 çay kaşığı"
+        },
+        {
+          "name": "Nane",
+          "amount": "1 tutam"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Soğanı ince doğra, kabakları ve domatesi küp kes ve sarımsağı ince kıy.",
+          "image": null
+        },
+        {
+          "text": "Tüm malzemeleri salçayla birlikte tencereye koyup karıştır ve su ekleme.",
+          "image": null
+        },
+        {
+          "text": "Kapağı kapat ve yüksek ateşte 5 dakika, sonra en kısık ateşte 20 dakika pişir.",
+          "image": null
+        },
+        {
+          "text": "Nane serpip yoğurtla sıcak ya da ılık servis et.",
+          "image": null
+        }
+      ],
+      "sourceUrl": "https://yemek.com/tarif/kabak-cintmesi/"
     }
   ]
 }
